@@ -63,7 +63,7 @@ gcc -std=gnu11 -O1 -DKIT_HOST -o native/host native/host.c $(ls src/*.c | grep -
 ## Credits
 
 Design: Wyatt Lux.
-Made exclusively for: Addy "Unc" Easter (AVOCADO, ASTRO, MATHKIT), Calculus (KIRK). First Beta Tester (KIRK): Lily Wollum.
+Made exclusively for: Addy "Unc" (AVOCADO, ASTRO, MATHKIT), Calculus (KIRK). First Beta Tester (KIRK): Lily.
 Installer based on app_tools by commandblockguy. Font: DejaVu Sans Mono.
 AVOCADO's constants and atomic masses are from the AP Chemistry Course and Exam
 Description (College Board).
