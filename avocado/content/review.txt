@@ -1,0 +1,218 @@
+@review 1. Grams to moles
+# Unit 1: moles
+How many moles are in 25.0 g of calcium carbonate, CaCO3?
+* Tool: Unit 1 > 1.1 Grams, moles, particles
+@answer
+| M = 40.08 + 12.01 + 3(16.00)
+|   = 100.09 g/mol
+| mol = 25.0 g / 100.09 g/mol
+> 0.250 mol CaCO3
+
+@review 2. Empirical formula
+# Unit 1: composition
+A compound is 40.0% C, 6.71% H and 53.3% O. Its molar mass is 180 g/mol. Find the empirical and molecular formulas.
+* Tool: Unit 1 > 1.3 Empirical formula
+@answer
+| C  40.0/12.01 = 3.33 mol
+| H  6.71/1.008 = 6.66 mol
+| O  53.3/16.00 = 3.33 mol
+| divide by 3.33  ->  1 : 2 : 1
+| empirical CH2O = 30.03 g/mol
+| 180 / 30.03 = 6
+> Empirical CH2O, molecular C6H12O6
+
+@review 3. Electron configuration
+# Unit 1: electrons
+Write the electron configuration of Fe3+. How many unpaired electrons does it have?
+* Tool: Unit 1 > 1.5 Electron configuration
+@answer
+| Fe   [Ar]4s2 3d6
+* Cations lose the highest-n electrons first: both 4s, then one 3d.
+| Fe3+ [Ar]3d5
+* Five d orbitals, five electrons: one in each (Hund's rule).
+> [Ar]3d5, 5 unpaired electrons
+
+@review 4. Periodic trends
+# Unit 1: trends
+(a) Which is larger, Na or Mg?
+(b) Which has the higher first ionization energy, Cl or Br?
+* Tool: Unit 1 > 1.7 Compare two elements
+@answer
+* (a) Same period. Mg has one more proton pulling on the same shell.
+> (a) Na is larger
+* (b) Same group. Br's valence electrons are one shell farther out and more shielded.
+> (b) Cl has the higher IE
+
+@review 5. VSEPR shape
+# Unit 2: shapes
+Give the shape, bond angle, hybridization and polarity of SF4.
+* Tool: Unit 2 > 2.7 VSEPR shape
+@answer
+| valence e- = 6 + 4(7) = 34
+| 4 bonds use 8, each F needs 6 more
+| 34 - 8 - 24 = 2  ->  1 lone pair on S
+| 4 bonds + 1 lone pair = 5 domains
+> Seesaw, about 90° and 120°, sp3d, polar
+
+@review 6. Ideal gas law
+# Unit 3: gases
+What volume do 2.00 mol of gas take up at 1.50 atm and 300. K?
+* Tool: Unit 3 > 3.4 Ideal gas
+@answer
+| V = nRT / P
+|   = (2.00)(0.08206)(300.) / 1.50
+> V = 32.8 L
+
+@review 7. Dilution
+# Unit 3: solutions
+50.0 mL of 6.00 M HCl is diluted to 300. mL. What is the new molarity?
+* Tool: Unit 3 > 3.7 Dilution
+@answer
+| M1V1 = M2V2
+| (6.00)(50.0) = M2(300.)
+> M2 = 1.00 M
+
+@review 8. Grams to grams
+# Unit 4: stoichiometry
+How many grams of water form when 10.0 g of propane, C3H8, burns completely?
+* Tool: Unit 4 > 4.5 Grams to grams
+@answer
+| C3H8 + 5O2 → 3CO2 + 4H2O
+| 10.0 g / 44.09 = 0.2268 mol C3H8
+| x 4 mol H2O / 1 mol C3H8
+|   = 0.9071 mol H2O
+| x 18.02 g/mol
+> 16.3 g H2O
+
+@review 9. Limiting reactant
+# Unit 4: limiting reactant
+5.00 g of H2 reacts with 32.0 g of O2 to make water. Which is limiting, how much water forms, and how much of the other reactant is left?
+* Tool: Unit 4 > 4.5 Limiting reactant
+@answer
+| 2H2 + O2 → 2H2O
+| H2: 5.00/2.016 = 2.480 mol, /2 = 1.240
+| O2: 32.0/32.00 = 1.000 mol, /1 = 1.000
+* O2 has the smaller ratio, so it runs out first.
+| H2O = 2(1.000) mol x 18.02 = 36.0 g
+| H2 used 2.000 mol, left 0.480 mol
+|   = 0.968 g
+> O2 limiting, 36.0 g H2O, 0.968 g H2 left
+
+@review 10. Half-life
+# Unit 5: first order
+A first-order reaction has k = 0.0231 min^-1. Find the half-life. What fraction is left after 90.0 minutes?
+* Tool: Unit 5 > 5.3 Half-lives
+@answer
+| t1/2 = 0.693 / k = 0.693 / 0.0231
+|      = 30.0 min
+| 90.0 min = 3 half-lives
+| (1/2)^3 = 1/8
+> 30.0 min; 1/8 is left
+
+@review 11. Rate law
+# Unit 5: rate law
+When [A] doubles from 0.10 M to 0.20 M, the rate goes from 0.0050 to 0.020 M/s. What is the order in A?
+* Tool: Unit 5 > 5.2 Rate law from data
+@answer
+| rate ratio = 0.020 / 0.0050 = 4
+| 2^m = 4
+> Second order in A: rate = k[A]^2
+
+@review 12. Calorimetry
+# Unit 6: calorimetry
+A reaction in 50.0 g of water raises the temperature from 22.0 °C to 28.5 °C. 0.0250 mol reacted. Find ΔH in kJ/mol.
+* Tool: Unit 6 > 6.4 Calorimetry
+@answer
+| q soln = (50.0)(4.18)(6.5) = 1359 J
+| q rxn = -1359 J
+| ΔH = -1.359 kJ / 0.0250 mol
+> ΔH = -54.3 kJ/mol (exothermic)
+
+@review 13. Enthalpy of formation
+# Unit 6: ΔHf°
+CH4 + 2O2 → CO2 + 2H2O(l). ΔHf°: CH4 -74.8, CO2 -393.5, H2O(l) -285.8 kJ/mol. Find ΔH°.
+* Tool: Unit 6 > 6.8 Products - reactants
+@answer
+| products: -393.5 + 2(-285.8)
+|         = -965.1
+| reactants: -74.8 + 2(0) = -74.8
+| ΔH° = -965.1 - (-74.8)
+> ΔH° = -890.3 kJ
+
+@review 14. ICE table
+# Unit 7: equilibrium
+H2 + I2 <=> 2HI, K = 49. Both start at 0.100 M with no HI. Find the equilibrium concentrations.
+* Tool: Unit 7 > 7.7 ICE table
+@answer
+| (2x)^2 / (0.100 - x)^2 = 49
+| take the square root:
+| 2x / (0.100 - x) = 7
+| 9x = 0.700  ->  x = 0.0778
+| [HI] = 2x = 0.156 M
+| [H2] = [I2] = 0.100 - x = 0.0222 M
+> [HI] 0.156 M, [H2] = [I2] = 0.0222 M
+
+@review 15. Molar solubility
+# Unit 7: Ksp
+Ksp of AgCl is 1.8E-10. Find its molar solubility.
+* Tool: Unit 7 > 7.11 Ksp and solubility
+@answer
+| AgCl <=> Ag+ + Cl-
+| Ksp = s · s = s^2
+| s = √(1.8E-10)
+> s = 1.3E-5 M
+
+@review 16. Weak acid pH
+# Unit 8: weak acid
+Find the pH of 0.10 M acetic acid, Ka = 1.8E-5.
+* Tool: Unit 8 > 8.3 Weak acid or base pH
+@answer
+| Ka = x^2 / (0.10 - x)
+| x ≈ √(1.8E-5 x 0.10) = 1.3E-3 M
+| 1.3E-3 / 0.10 = 1.3% (under 5%, OK)
+| pH = -log(1.3E-3)
+> pH = 2.87
+
+@review 17. Buffer pH
+# Unit 8: buffers
+A buffer has 0.20 M HA and 0.30 M A-. pKa = 4.74. Find the pH.
+* Tool: Unit 8 > 8.9 Buffer pH
+@answer
+| pH = pKa + log([A-]/[HA])
+|    = 4.74 + log(0.30/0.20)
+|    = 4.74 + 0.18
+> pH = 4.92
+
+@review 18. Gibbs free energy
+# Unit 9: favorability
+N2 + 3H2 → 2NH3: ΔH° = -92 kJ, ΔS° = -199 J/K. Is it favored at 298 K? Above what temperature does it stop being favored?
+* Tool: Unit 9 > 9.3 ΔG = ΔH - TΔS
+@answer
+| ΔG = -92 - (298)(-0.199)
+|    = -32.7 kJ  (favored)
+| ΔH-, ΔS-: favored at low T
+| T = ΔH / ΔS = 92 / 0.199
+> Favored at 298 K; not favored above 462 K
+
+@review 19. Cell potential
+# Unit 9: galvanic cell
+Zn | Zn2+ || Cu2+ | Cu. E°(Cu2+/Cu) = +0.34 V, E°(Zn2+/Zn) = -0.76 V. Find E°cell and ΔG°.
+* Tool: Unit 9 > 9.9 Cell potential
+@answer
+| Cu2+ is reduced (cathode)
+| E°cell = 0.34 - (-0.76) = 1.10 V
+| ΔG° = -nFE° = -(2)(96485)(1.10)
+|     = -212,000 J
+> E°cell = 1.10 V, ΔG° = -212 kJ
+
+@review 20. Electrolysis
+# Unit 9: Faraday
+How many grams of copper plate out from Cu2+ with 2.00 A for 30.0 minutes?
+* Tool: Unit 9 > 9.11 Electrolysis
+@answer
+| t = 30.0 min x 60 = 1800 s
+| q = It = (2.00)(1800) = 3600 C
+| mol e- = 3600 / 96485 = 0.0373
+| mol Cu = 0.0373 / 2 = 0.0187
+| g = 0.0187 x 63.55
+> 1.19 g Cu

@@ -1,0 +1,748 @@
+@doc dso|M31 Andromeda
+# M31 - Andromeda Galaxy (NGC 224)
+| Type   SA(s)b spiral, normal
+| Dist   765 kpc = 2.5 Mly
+| Mag    3.4 (naked eye)
+| Size   150,000-220,000 ly disk
+| Stars  about 1 trillion
+| SMBH   1-2 E8 Msun, double nucleus
+| Const  Andromeda
+* Largest galaxy in the Local Group. Satellites: M32 (compact elliptical), M110 (dwarf elliptical).
+* 1923-25: Hubble found Cepheid V1 and showed M31 is far outside the Milky Way. Ended the Great Debate (Shapley vs Curtis, 1920).
+* BLUESHIFTED: approaching at 110 km/s (vs Milky Way), 300 km/s vs the Sun. Hubble's law fails in the Local Group.
+* Merger with the Milky Way: old forecast 4-5 Gyr. A 2025 study: only about 50% odds within 10 Gyr. Nickname: Milkomeda.
+* IR (Spitzer, Herschel): dust and star-forming ring 10 kpc from center, maybe from M32 passing through.
+* Low SFR 0.3-0.5 Msun/yr. A quiet "green valley" galaxy.
+* Giant Stellar Stream = debris of a satellite torn apart about 2 Gyr ago.
+* About 450 globular clusters. Mayall II (G1) is the most massive in the Local Group.
+* Vera Rubin and Kent Ford (1970): flat rotation curve = dark matter.
+* X-ray: hundreds of X-ray binaries, many LMXBs in bulge and GCs. UV (GALEX) shows young stars in arms and rings.
+> Likely Qs: Cepheid distance; why blueshifted; Pop I vs II locations; mass from rotation curve.
+
+@doc dso|Sombrero M104
+# Sombrero Galaxy (M104, NGC 4594)
+| Type   Sa spiral, 6 deg from edge-on
+| Dist   9.5 Mpc = 31 Mly
+| Mag    8.0
+| Size   50,000 ly visible disk
+| SMBH   about 1 E9 Msun
+| GCs    1,200-2,000
+| Const  Virgo (edge of Virgo Cluster)
+* Huge bright bulge plus a dark dust lane = the hat shape.
+* A NORMAL galaxy: low star formation. JWST MIRI (2024) shows a smooth, clumpy dust ring with no bright starburst knots.
+* About 10x the Milky Way's globular clusters, tied to its massive bulge and halo.
+* Nucleus is a LINER (weak AGN). X-ray and radio from the core; Chandra sees hot halo gas.
+* Spitzer IR: dust ring glows at 8 um. Hubble optical: bulge and dust lane. Know both.
+* Metal-rich halo suggests past major mergers.
+* Vesto Slipher (1912) measured its redshift, about 1,000 km/s: early sign of expansion.
+> Likely Qs: classify from image; why bulge looks huge (edge-on); GC counts; normal vs starburst; SMBH and M-sigma.
+
+@doc dso|M51 Whirlpool
+# Whirlpool Galaxy (M51a, NGC 5194)
+| Type   SA(s)bc pec, grand design
+| Dist   8.6 Mpc (23-31 Mly)
+| Pair   NGC 5195 (M51b), SB0/Irr pec
+| Const  Canes Venatici
+| Found  Messier 1773
+| Spiral Lord Rosse 1845 (first seen)
+* Classic interacting pair. NGC 5195 passed by a few hundred Myr ago. Tides boosted the density waves and star formation. A tidal bridge links them.
+* Arms: pink HII regions (H-alpha) and blue young clusters. Dust lanes on the inner edge of arms (density wave shock).
+| SN 1994I   Type Ic
+| SN 2005cs  Type II-P
+| SN 2011dh  Type IIb
+* Three core-collapse SNe in 20 years = high star formation rate.
+* Chandra: many X-ray binaries and several ULXs. M51-ULS-1 showed a dip: possible planet transit (2021), first extragalactic planet candidate.
+* Low-luminosity AGN (Seyfert 2).
+> Likely Qs: why arms are so strong (tides + density waves); SN types from spectra; ULX Eddington mass.
+
+@doc dso|NGC 4536
+# NGC 4536
+| Type   SAB(rs)bc intermediate spiral
+| Dist   15 Mpc = 49 Mly (Cepheids)
+| Where  Virgo, Southern Extension
+| SN     SN 1981B, Type Ia
+| Burst  nuclear / circumnuclear
+* THE distance-ladder galaxy. Hubble measured Cepheids here to calibrate SN 1981B, which calibrates Type Ia peak brightness, which gives H0.
+> Chain: parallax -> Milky Way Cepheids -> Cepheids in NGC 4536 -> SN 1981B absolute mag -> distant SNe Ia -> H0.
+* Teams: Saha/Sandage, HST Key Project, later SH0ES and JWST.
+* Weak bar and pseudo-ring. The bar drives gas inward and feeds the nuclear starburst (bright in IR and H-alpha).
+* Hubble image: long open patchy arms, blue clusters, pink HII regions.
+> Likely Qs: Cepheid P and m to distance; SN Ia peak m to M; why Cepheids cannot reach z=1 but SNe Ia can.
+
+@doc dso|MCG+07-33-027
+# MCG+07-33-027
+| Type   face-on spiral, starburst
+| Dist   300-330 Mly
+| z      0.0245 (cz = 7,340 km/s)
+| Const  Hercules
+| Envir  isolated field galaxy
+| SN     SN 2005bk, Type Ic
+* Hubble ACS image, July 2016 ("A lonely birthplace"). Face-on arms full of star-forming knots. A bright foreground star sits next to it.
+* A starburst with NO companion to blame. Trigger unknown: internal processes, gas accretion, or an old minor merger.
+* Lesson: starbursts are usually triggered by interactions, but not always.
+* Normal galaxies form a few Msun/yr. Starbursts up to 100x more.
+* Type Ic SN fits a galaxy rich in young massive stars.
+> Distance from Hubble's law: d = cz/H0 = 7340/70 = 105 Mpc = 340 Mly.
+> Likely Qs: Hubble's law math; starburst triggers; field vs cluster; image ID.
+
+@doc dso|NGC 1569
+# NGC 1569 (Arp 210, UGC 3056)
+| Type   dwarf irregular IBm, starburst
+| Dist   3.4 Mpc = 11 Mly
+| Group  IC 342 group
+| Metal  low, about 1/4 solar
+| SSCs   A (double) and B
+| Const  Camelopardalis
+* One of the nearest starbursts. Galaxy-wide burst for the last 100 Myr.
+* Super star clusters A and B: young, massive (E5-E6 Msun), compact. Possible future globular clusters. SSC A has Wolf-Rayet stars.
+* Galactic wind: H-alpha filaments and bubbles. Chandra sees hot metal-rich gas flowing out. Supernovae eject metals, which keeps metallicity low.
+* 2008 Hubble TRGB distance: moved from 7 to 11 Mly. So it is brighter than thought, a true starburst, and sits in the IC 342 group.
+* Near the Milky Way plane: strong foreground reddening.
+> Likely Qs: TRGB method; why dwarfs lose metals (shallow gravity well); SSCs vs globular clusters.
+
+@doc dso|Antennae
+# Antennae (NGC 4038/4039, Arp 244)
+| Type   merging pair of spirals
+| Dist   14-22 Mpc (45-65 Mly)
+| Stage  early-mid merger
+| Tails  two long tidal tails
+| SN     SN 2007sr, Type Ia
+| Const  Corvus
+* Best-known nearby MAJOR MERGER. First on the Toomre sequence. Toomre and Toomre (1972) modeled the tails.
+* First pass a few hundred Myr ago. Nuclei merge in a few hundred Myr more. Likely ends as an elliptical.
+* Colliding gas clouds make thousands of young clusters, many of them super star clusters.
+* Brightest star formation is in the dusty OVERLAP REGION between the nuclei: hidden in optical, bright in IR (Spitzer, JWST) and ALMA CO.
+* Chandra: hot gas rich in Ne, Mg, Si, Fe, plus more than a dozen ULXs.
+* Tidal dwarf galaxies may be forming at the tip of the southern tail.
+* Distance fight: TRGB 45 Mly vs Cepheid/SN ladder 70 Mly.
+> Likely Qs: label tails vs overlap; X-ray image ID; why mergers trigger starbursts; ULX Eddington mass.
+
+@doc dso|Arp 143
+# Arp 143 (NGC 2445 + NGC 2444)
+| Type   interacting pair
+| Dist   180-190 Mly
+| Const  Lynx
+| 2445   distorted gas-rich spiral
+| 2444   lenticular S0 pec, gas-poor
+| Image  Hubble 2022, space triangle
+* The two passed through each other about 100 Myr ago. Star formation fired up in gas-rich NGC 2445.
+* TRIANGLE, not a ring, because NGC 2444 is still close and tugging on it.
+* Ages: outer streamers 50-100 Myr, center only 1-2 Myr. Star formation is moving INWARD.
+* NGC 2444 pulled a bridge of gas and young blue stars from its partner.
+* Pink blobs = dusty young clusters (H-alpha). Blue clumps = young stars.
+* VLA radio (HI): a 570,000 ly hydrogen tail, invisible in optical.
+> Likely Qs: read ages of regions; ring vs triangle; gas-rich vs gas-poor; HI traces tidal debris.
+
+@doc dso|Arp 147
+# Arp 147
+| Type   ring galaxy + S0/elliptical
+| Dist   430 Mly
+| Const  Cetus
+| Image  Hubble 2008
+| X-ray  Chandra 2011: ULXs in ring
+| Shape  looks like the number 10
+* The "1" (gas-poor) punched through the disk of the "0". An expanding ring of compressed gas became a blue ring of star formation.
+* Reddish knot at lower left of the ring = leftover nucleus of the hit galaxy.
+* About ten ULXs in the ring: black holes in HMXBs born from massive stars. Ring galaxies are ULX factories.
+* Classic test image: Hubble blue ring with Chandra pink dots.
+> Likely Qs: how rings form; why ULXs trace young massive stars; color = age (blue young, red old).
+
+@doc dso|Cartwheel
+# Cartwheel Galaxy (ESO 350-40)
+| Type   collisional ring galaxy
+| Dist   500 Mly
+| Const  Sculptor
+| Ring   150,000 ly across
+| Found  Fritz Zwicky, 1941
+| Images Hubble, Chandra, JWST 2022
+* A small galaxy plunged through the center 200-400 Myr ago. A ring density wave moves outward like a ripple in a pond.
+* Bright inner ring and colorful outer ring joined by spokes.
+* Outer ring: intense star formation, supernovae, many ULXs. It is expanding and sweeping up gas.
+* JWST 2022 (NIRCam + MIRI): hot dust in inner ring and spokes, single clusters, PAH emission. Still in transition.
+* Was probably a spiral. May return toward a spiral shape as the ring fades.
+* Which small companion was the bullet is still debated.
+> Likely Qs: ring physics; JWST IR vs Hubble optical; ULXs in low-metallicity rings; inner vs outer ring ages.
+
+@doc dso|M82 Cigar
+# M82 - Cigar Galaxy (NGC 3034)
+| Type   starburst, edge-on, I0
+| Dist   3.5 Mpc = 12 Mly
+| Group  M81 group, Ursa Major
+| SFR    about 10 Msun/yr
+| IR     brightest galaxy in IR sky
+| Mag    8.4
+* The PROTOTYPE starburst. A close pass by M81 (100+ Myr ago) drove gas to the center.
+* SUPERWIND: bipolar outflow perpendicular to the disk. Red H-alpha filaments, hot X-ray gas (Chandra), dust and PAHs in IR.
+* Supernova rate about 1 per 10-20 yr. Many seen only in radio (SN 2008iz).
+* Very-high-energy gamma rays (VERITAS 2009) from cosmic rays hitting gas.
+# M82 X-1
+* Brightest ULX in M82, up to 1 E41 erg/s. 3:2 QPOs suggest an IMBH of about 400 Msun (Pasham 2014).
+# M82 X-2
+* FIRST ULX PULSAR (NuSTAR, Bachetti 2014). Neutron star, 1.37 s spin, 2.5 day orbit, about 100x Eddington. Proved some ULXs are neutron stars.
+# SN 2014J
+* Type Ia, found Jan 21 2014 by Steve Fossey and students at UCL. Nearest SN Ia in decades.
+* Heavy dust: Av = 2 with odd Rv = 1.4.
+* First Co-56 gamma-ray lines from a SN Ia (INTEGRAL, 847 and 1238 keV).
+* No bright companion in pre-explosion images: limits the single-degenerate model.
+* Spectrum: strong Si II, Na I D, no H.
+> Likely Qs: Eddington mass X-1 vs X-2; why pulses prove a NS; SN 2014J extinction; superwind images.
+
+@doc dso|GW170817
+# GW170817 (GRB 170817A, AT 2017gfo)
+| Event  binary neutron star merger
+| Date   Aug 17 2017, 12:41 UTC
+| Host   NGC 4993 (S0) in Hydra
+| Dist   40 Mpc = 130 Mly
+| Mass   1.17-1.60 Msun each
+| Total  2.74 Msun
+| Seen   LIGO H + L, Virgo
+* First GW from a neutron-star merger and first GW with light. Birth of multi-messenger astronomy with GWs. About 100 s in band.
+# Timeline
+| +0       merger (GW)
+| +1.7 s   GRB 170817A (Fermi GBM)
+| +11 h    optical: Swope, SSS17a
+| +9 d     X-rays (Chandra)
+| +16 d    radio (VLA)
+* Sky area 28 square deg thanks to 3 detectors. About 70 observatories followed up.
+# Kilonova
+* Powered by decay of new r-process nuclei. Early BLUE (lanthanide-poor) then RED/IR (lanthanide-rich, opaque).
+* Strontium seen. Ejecta 0.05 Msun at 0.1-0.3c. Mergers make gold and platinum.
+# Jet and physics
+* GRB was faint: structured jet viewed 20-30 deg off-axis. Afterglow rose for 150 days.
+* GWs travel at c to 1 part in E15.
+* First standard siren: H0 = 70 +12/-8.
+* Remnant about 2.7 Msun, probably a black hole. No neutrinos seen.
+> Likely Qs: delay time math; why GW gives distance directly; blue vs red; why GRB faint; old S0 host = long delay.
+
+@doc dso|Terzan 5
+# Terzan 5
+| Type   globular-cluster-like system
+| Dist   5.9 kpc = 19,000 ly
+| Where  Galactic bulge, Sagittarius
+| Found  Agop Terzan, 1968
+| Dust   E(B-V) = 2.4, use infrared
+| MSPs   49+, most of any GC
+* Millisecond pulsar champion. Holds PSR J1748-2446ad, the FASTEST pulsar: 716 Hz (1.40 ms).
+* Many LMXBs, such as the 11 Hz X-ray pulsar IGR J17480-2446. Bright Fermi gamma-ray source.
+* Why so many MSPs: highest stellar encounter rate of any Milky Way GC. Neutron stars get captured into binaries and recycled (spun up).
+# Not a normal globular
+* Ferraro 2009 (near-IR): TWO red clumps = two populations.
+| Pop 1  [Fe/H] -0.2, 12 Gyr
+| Pop 2  [Fe/H] +0.3, 4.5 Gyr
+* Normal GCs cannot hold supernova ejecta to self-enrich in iron.
+* Likely a surviving fragment of the building blocks of the Galactic bulge. Only Omega Centauri has a similar iron spread.
+* Observe with near-IR (HST, JWST), radio (GBT, MeerKAT, FAST), X-ray (Chandra).
+> Likely Qs: why GCs have MSPs and LMXBs; recycling; CMD with two red clumps; Pop II vs metal-rich.
+
+@doc topic|EM Spectrum
+# Bands and what emits them
+| Gamma  < 0.01 nm
+* GRBs, pulsars, decay lines (Co-56 in SN 2014J), AGN jets. Fermi, INTEGRAL, Swift BAT.
+| X-ray  0.01-10 nm
+* Gas at E6-E8 K (SN remnants, galactic winds), accretion onto NS/BH (X-ray binaries, ULXs). Chandra, XMM, NuSTAR, NICER.
+| UV     10-400 nm
+* Hot young O and B stars = recent star formation. GALEX, Swift UVOT, Hubble.
+| Optical 400-700 nm
+* Starlight. H-alpha 656.3 nm from HII regions. Dust lanes look dark. Hubble.
+| IR     0.7 um - 1 mm
+* Warm dust (starbursts are IR-bright), cool stars, PAHs. Sees through dust. Spitzer, JWST, WISE, Herschel.
+| Radio  > 1 mm
+* 21-cm HI (rotation curves, tidal gas), synchrotron, pulsars, CO gas. VLA, ALMA, MeerKAT, FAST, GBT.
+# Rules
+* E = hf = hc/lambda. c = f x lambda. hc = 1240 eV nm.
+* Hot = short wavelength. Cool = long.
+* Synchrotron is non-thermal: not a blackbody.
+# Kirchhoff's laws
+* Continuous: hot dense object.
+* Emission lines: hot thin gas (HII regions, nebulae, kilonova).
+* Absorption lines: continuum seen through cooler gas (stars).
+* Line strength depends mostly on TEMPERATURE, not abundance.
+
+@doc topic|Spectral Lines
+# Lines to recognize (nm)
+| H-alpha   656.3   Balmer n=3->2
+| H-beta    486.1
+| H-gamma   434.0
+| H-delta   410.2
+| Ly-alpha  121.6   UV, n=2->1
+| Ca II K   393.4   G and K stars
+| Ca II H   396.8
+| Na I D    589.0, 589.6
+| He II     468.6   O, Wolf-Rayet
+| He I      587.6   B stars
+| Si II     635.5   Type Ia SN
+| [O III]   500.7   forbidden
+| [N II]    658.4   forbidden
+| HI        21 cm = 1420 MHz
+* Balmer lines strongest in A stars. H-alpha emission traces star formation.
+* Si II is seen near 615 nm, blueshifted about 10,000 km/s.
+* TiO bands = M stars.
+* [O III]/[N II] ratios split star-forming from AGN (BPT diagram).
+# Doppler and redshift
+* z = (obs - rest)/rest = v/c for small v.
+* Relativistic: 1+z = sqrt((1+B)/(1-B)).
+* Broad lines: rotation or velocity dispersion.
+* Pressure broadening: wide lines in dwarfs, narrow in supergiants. This sets luminosity class.
+
+@doc topic|Spectral Types
+# O B A F G K M (L T Y)
+* Oh Be A Fine Girl/Guy Kiss Me. Subclasses 0-9, A0 hotter than A9. Sun = G2 V.
+| O  > 30,000 K   blue
+* He II, weak H. Zeta Puppis.
+| B  10,000-30,000  blue-white
+* He I, H growing. Rigel, Spica.
+| A  7,500-10,000  white
+* Strongest H Balmer. Vega, Sirius.
+| F  6,000-7,500   yellow-white
+* Ca II H&K rising. Procyon, Polaris.
+| G  5,200-6,000   yellow
+* Strong Ca II, metals, G band. Sun.
+| K  3,700-5,200   orange
+* Neutral metals. Arcturus, Aldebaran.
+| M  2,400-3,700   red
+* TiO bands. Betelgeuse, Proxima.
+| L T Y  < 2,400   brown dwarfs
+* Hydrides, methane (T), ammonia (Y).
+* W = Wolf-Rayet: hot stripped massive stars, broad emission. C = carbon stars. D = white dwarfs (DA = H, DB = He).
+* Annie Jump Cannon built the system. Cecilia Payne (1925): stars are mostly H and He.
+# Luminosity classes (MK)
+| 0/Ia+ hypergiants
+| Ia Ib supergiants
+| II    bright giants
+| III   giants
+| IV    subgiants
+| V     main sequence
+| VI/sd subdwarfs
+| VII/D white dwarfs
+* Giants have low gravity = narrow lines.
+
+@doc topic|H-R Diagram
+# Layout
+* x: temperature (or type, or B-V), HOT ON THE LEFT. y: luminosity or absolute magnitude.
+* Main sequence: 90% of stars, core H fusion. Upper left = massive, hot, short-lived.
+* Giants and supergiants: upper right (cool but luminous = huge).
+* White dwarfs: lower left (hot, dim, Earth-sized).
+# Relations
+* L ~ M^3.5
+* Lifetime = E10 yr x M^-2.5. 10 Msun lives 30 Myr; 0.5 Msun lives 60 Gyr.
+# Instability strip
+* Nearly vertical band of pulsators. Top to bottom: Cepheids, RR Lyrae (on the horizontal branch), Delta Scuti (on MS), ZZ Ceti white dwarfs.
+# Clusters
+* Same age, distance, composition.
+* Main-sequence TURNOFF gives age. Lower turnoff = older.
+* Globulars: turnoff near 0.8 Msun = 10-13 Gyr.
+* MS fitting: vertical shift = m - M.
+* Isochrone = model curve of one age.
+* Two red clumps = two populations (Terzan 5).
+* Blue stragglers: above the turnoff, from mergers or mass transfer.
+
+@doc topic|Stellar Evolution
+# Star formation
+* Cold giant molecular clouds (10-20 K) collapse when gravity beats pressure (Jeans mass).
+* Triggers: supernova shocks, spiral density waves, galaxy collisions.
+* Protostar, then T Tauri (low mass) or Herbig Ae/Be, then main sequence at 10 million K.
+* IMF: many small stars, few big (Salpeter slope -2.35).
+* Min star mass 0.08 Msun. Max 150-300 Msun.
+* HII regions glow in H-alpha: star formation in the last 10 Myr.
+# Fusion
+| p-p chain   10-15 MK  < 1.3 Msun
+| CNO cycle   > 17 MK   massive
+| Triple-alpha 100 MK   He -> C
+| C, Ne, O    0.6-2 GK  > 8 Msun
+| Si burning  3 GK      about a day
+* Iron cannot release energy by fusion: core collapse.
+# Low mass (< 8 Msun)
+* MS, subgiant, red giant branch.
+* Helium flash (< 2 Msun).
+* Horizontal branch or red clump.
+* AGB: thermal pulses, s-process.
+* Planetary nebula, then white dwarf (max 1.4 Msun, Chandrasekhar).
+# High mass (> 8 Msun)
+* Supergiants. Onion shells around an iron core.
+* Core collapse in < 1 s. 99% of the energy leaves as neutrinos.
+* Leaves a neutron star or black hole.
+# Remnants by initial mass
+| < 8 Msun     white dwarf
+| 8-20/25      neutron star
+| > 20-25      black hole
+* Low metallicity = weak winds = bigger black holes. One reason ULXs fill Cartwheel and Arp 147.
+* r-process (NS mergers) and s-process (AGB) make elements past iron.
+
+@doc topic|Supernovae
+# Types (spectrum near peak)
+| Ia   no H, strong Si II
+* Thermonuclear C/O white dwarf near 1.4 Msun. In ALL galaxy types.
+| Ib   no H, has He
+* Core collapse, H envelope stripped.
+| Ic   no H, no He
+* Core collapse, stripped of both. Ic-BL linked to long GRBs.
+| II-P H lines, 100-day plateau
+* Core collapse of a red supergiant.
+| II-L H, linear decline
+| IIn  narrow H emission
+| IIb  H early, then like Ib
+* Core-collapse types appear only in star-forming regions.
+# Type Ia: standard candles
+* Peak M = -19.3 (about 5 billion Lsun).
+* Powered by Ni-56 -> Co-56 (6.1 d) -> Fe-56 (77 d). About 0.6 Msun Ni.
+* Phillips relation: brighter ones fade slower.
+* Single-degenerate (WD + star) vs double-degenerate (two WDs).
+* Tail fades 0.0098 mag/day.
+* 1998: showed expansion is speeding up (dark energy). Nobel 2011: Perlmutter, Schmidt, Riess.
+* Calibrated by Cepheids in hosts like NGC 4536 (SN 1981B).
+
+@doc topic|Variable Stars
+# Why they pulse
+* Kappa mechanism: a partly ionized helium layer acts as a valve. Compressed = more opaque, traps heat, pushes out.
+* Leavitt (1908, 1912): period-luminosity law from the SMC.
+# Classical (Type I) Cepheids
+* Pop I, young, 4-20 Msun.
+* Yellow supergiants F6-K2 Ib.
+* Period 1-100 days. M = -2 to -7.
+* Reach 40+ Mpc with HST/JWST.
+# Type II Cepheids (W Virginis)
+* Pop II, old, 0.5-0.6 Msun.
+* 1.5 mag fainter at the same period.
+# RR Lyrae
+* Pop II, horizontal branch.
+* Period 0.2-1 day. Mv = +0.6.
+* Reach about 1 Mpc. Found in globulars.
+* RRab: sawtooth. RRc: sinusoidal.
+# Formulas
+> Mv = -2.43 (log P - 1) - 4.05
+> RR Lyrae: Mv = 0.23 [Fe/H] + 0.93
+* Use the test's P-L relation if given.
+* Light curve: fast rise, slow fall.
+* Baade (1952) split Type I and II: distance scale doubled.
+# Others
+* Eclipsing binaries: flat bottoms.
+* Mira: 100-1000 days, AGB.
+* Delta Scuti: hours.
+
+@doc topic|Compact Objects
+# White dwarf
+* Electron degeneracy. Max 1.4 Msun. Earth-sized. Heavier = smaller.
+# Neutron star
+* 1.2-2.3 Msun, radius 10-12 km. Fast spin, B = E8-E15 G.
+# Black hole
+* Rs = 2GM/c^2 = 3 km per Msun.
+* Stellar 3-100+, IMBH E2-E5, SMBH E5-E10 Msun.
+# Pulsars
+* Spinning NS with a lighthouse beam. Jocelyn Bell Burnell, 1967.
+* Normal: P = 0.1-1 s. Magnetars: 2-12 s, E14-E15 G.
+* Millisecond pulsars: 1.4-10 ms, RECYCLED by accretion in an LMXB.
+* Dense globulars make many MSPs. Terzan 5 has the most.
+# X-ray binaries
+* HMXB: O/B donor, young regions. Number tracks star formation rate.
+* LMXB: low-mass donor, old regions (bulges, globulars). Number tracks stellar mass.
+* Accretion is about 10% efficient vs 0.7% for fusion.
+# Eddington limit
+> L = 1.26 E38 erg/s per Msun
+* Radiation pressure balances gravity.
+# ULXs
+* Off-nuclear, Lx > E39 erg/s.
+* 1. IMBH (M82 X-1, 400 Msun).
+* 2. Super-Eddington + beaming.
+* 3. Neutron stars (M82 X-2).
+* Found in starbursts and ring galaxies. Brightest end of HMXBs.
+# Tidal disruption events
+* Star torn apart inside rt = R (Mbh/M)^(1/3). Flare fades as t^(-5/3).
+
+@doc topic|Grav Waves & Messengers
+# Gravitational waves
+* Ripples in spacetime from accelerating masses. Travel at c. Einstein 1916.
+* Hulse-Taylor binary pulsar (1974): orbit decays as predicted. Nobel 1993.
+* GW150914 (Sept 14 2015): first detection. 36 + 29 Msun black holes. Nobel 2017: Weiss, Barish, Thorne.
+* Strain h = dL/L, about E-21.
+* LIGO Hanford and Livingston (4 km), Virgo (3 km), KAGRA. Future: LISA.
+* Chirp: frequency and amplitude rise until merger, then ringdown.
+> f(GW) = 2 x f(orbit)
+* NS pairs last longer in band (100 s) than black holes (0.2 s).
+* Chirp mass = (m1 m2)^0.6/(m1+m2)^0.2
+* Standard sirens: waveform gives distance directly, no ladder.
+* 3 detectors = small sky area.
+# Neutrinos
+* Escape dense regions freely.
+* SN 1987A: about 25 detected, 2-3 hours before the light.
+* IceCube: blazar TXS 0506+056 (2017), NGC 1068 (2022).
+* None seen from GW170817.
+# Cosmic rays
+* Charged particles: magnetic fields bend them, so they do not point home.
+* Accelerated in supernova remnant shocks.
+* Starbursts (M82, NGC 253) glow in gamma rays from them.
+# Four messengers
+* Photons, gravitational waves, neutrinos, cosmic rays.
+
+@doc topic|Galaxy Types
+# Hubble classes
+| E0-E7  ellipticals
+* Smooth, old red stars, little gas. n = 10(1 - b/a). Many globulars.
+| S0     lenticular
+* Disk + bulge, no arms. NGC 2444, NGC 4993.
+| Sa-Sd  spirals
+* Sa: big bulge, tight arms. Sc/Sd: small bulge, loose arms, gas-rich.
+| SBa-SBc barred
+* Bars funnel gas inward. Milky Way = SBbc.
+| Irr    irregular
+* NGC 1569, M82 (I0).
+| pec/ring peculiar
+* Antennae, Cartwheel, Arp 147, Arp 143.
+# On the list
+| Sombrero  Sa
+| M31       Sb
+| M51       Sbc
+| NGC 4536  SABbc
+* de Vaucouleurs: SA no bar, SAB weak bar, SB strong bar. (r) ring, (s) S-shaped.
+* Arp's Atlas of Peculiar Galaxies (1966): 338 objects.
+* The tuning fork is NOT an evolution sequence.
+* Red sequence (quenched), blue cloud (star-forming), green valley (in between, like M31).
+# Structure
+* Thin disk: Pop I, gas, arms.
+* Bulge/bar: mostly old stars.
+* Halo: Pop II, globular clusters.
+* Dark halo: 80-90% of mass.
+* Pop I young metal-rich. Pop II old metal-poor. Pop III first stars.
+* [Fe/H] = 0 solar, -1 = 1/10 solar.
+# Milky Way numbers
+* Sun 8.2 kpc out, 230 km/s, 230 Myr orbit. 150-160 globulars. SFR 1-2 Msun/yr. Sgr A* 4.3 E6 Msun.
+# Globular vs open clusters
+* Globular: E4-E6 stars, 10-13 Gyr, halo and bulge.
+* Open: E2-E4 stars, young, disk.
+* GC counts: MW 150, M31 450, Sombrero 1,200-2,000.
+
+@doc topic|Starbursts & Mergers
+# Starburst
+* Forming stars so fast the gas runs out quickly: t = Mgas/SFR, much less than 10 Gyr.
+| Normal spiral 1-3 Msun/yr
+| M82           10 Msun/yr
+| ULIRGs        100s Msun/yr
+* Triggers: interactions and mergers, bars, gas accretion. Some have none (MCG+07-33-027).
+* Signs: UV and blue light, H-alpha, Wolf-Rayet features, huge far-IR, radio synchrotron, ULXs, PAHs.
+* LIRG > E11 Lsun. ULIRG > E12 Lsun.
+* Superwind: hot gas blown out both poles (M82, NGC 1569).
+* Bursts last E7-E8 yr, then post-starburst (E+A) galaxies.
+> SFR = 7.9 E-42 x L(H-alpha) erg/s
+* Kennicutt-Schmidt: SFR ~ gas^1.4.
+* Nuclear burst: M82, NGC 4536. Whole dwarf: NGC 1569. Rings: Cartwheel, Arp 147.
+* Super star clusters: E5-E6 Msun, may become globulars.
+# Interactions
+* Stars almost never collide. GAS clouds do: shocks and starbursts.
+* Tides make TAILS (far side) and BRIDGES (between).
+* Tidal stripping makes stellar streams.
+* Ring galaxies: head-on hit through the center launches a ring wave.
+* Major merger: mass ratio under 3-4 to 1. Two spirals can make an elliptical.
+* Wet = gas-rich. Dry = gas-poor.
+* Toomre sequence: 11 mergers by stage. Antennae early, NGC 7252 late.
+* Mergers feed AGN and grow black holes.
+
+@doc topic|Distance Ladder
+# Rungs (near to far)
+| Parallax       10 kpc (Gaia)
+* d(pc) = 1/p(arcsec).
+| Spectroscopic  10 kpc+
+* Spectrum gives type + class, read M off the HR diagram. Not real parallax.
+| MS fitting     clusters
+| RR Lyrae       1 Mpc
+| Cepheids       40-50 Mpc
+| TRGB           20-30 Mpc
+* Helium flash sets max RGB brightness, M(I) = -4.0.
+| Tully-Fisher   100-200 Mpc
+* Spirals: L ~ v^4.
+| Faber-Jackson  100s Mpc
+* Ellipticals: L ~ sigma^4.
+| Type Ia SN     1-10 Gpc
+| Std sirens     100s Mpc
+| Hubble's law   past 20-50 Mpc
+* Each rung calibrates the next, so errors pile up.
+# Distance modulus
+> m - M = 5 log d - 5 + A
+| mu  0 = 10 pc     mu 20 = 100 kpc
+| mu  5 = 100 pc    mu 25 = 1 Mpc
+| mu 10 = 1 kpc     mu 30 = 10 Mpc
+| mu 35 = 100 Mpc
+* Ignoring dust OVERestimates distance.
+* Av = Rv x E(B-V), Rv = 3.1.
+# Hubble's law
+> v = H0 d,  d = cz/H0  (z < 0.1)
+> Hubble time = 978/H0 Gyr
+* H0 = 70 gives 14.0 Gyr. Universe is 13.8 Gyr old.
+* Hubble tension: CMB (Planck) 67-68 vs Cepheid + SN Ia (SH0ES) 73. TRGB about 70.
+* Lemaitre derived it first (1927).
+* Nearby galaxies: peculiar velocities win. M31 is blueshifted.
+
+@doc topic|Orbits & Rotation
+# Kepler's laws
+* 1: ellipses. rp = a(1-e), ra = a(1+e).
+* 2: equal areas in equal times.
+* 3: P^2 = a^3/(M1+M2) in yr, AU, Msun.
+> v(circ) = sqrt(GM/r)
+> v(esc) = sqrt(2GM/r)
+> M(<r) = v^2 r / G
+> vis-viva: v^2 = GM(2/r - 1/a)
+# Binaries
+* Visual: a(AU) = angle/parallax.
+* SB2: M1/M2 = v2/v1. M1 a1 = M2 a2.
+* Eclipsing: i = 90 deg, true speeds. Deeper eclipse = hotter star hidden.
+* Edge-on SB2: a = (v1+v2)P/(2 pi).
+* Mass function f = P K^3/(2 pi G) is a LOWER LIMIT on the unseen mass.
+* Radial velocity = v sin i.
+# Galaxy rotation
+* From H-alpha or 21-cm HI. Correct for tilt: v = v(obs)/sin i.
+* Keplerian would fall as r^(-1/2). Observed FLAT = dark matter.
+* M-sigma: black hole mass tracks bulge velocity dispersion.
+> v(tan) = 4.74 x pm x d (km/s)
+* Space velocity = sqrt(vr^2 + vt^2).
+
+@doc ref|Formula Sheet
+# Light
+| Wien      lambda = 2.898E-3 / T
+| Stefan    L = 4 pi R^2 sigma T^4
+| Solar     L = R^2 (T/5772)^4
+| Flux      F = L / (4 pi d^2)
+| Photon    E = hc/lambda
+# Magnitudes
+| m1-m2 = -2.5 log(F1/F2)
+| 5 mag = 100x.  1 mag = 2.512x
+| m - M = 5 log d - 5 + A
+| d = 10^((m-M+5-A)/5) pc
+| Mbol = 4.74 - 2.5 log L
+| Av = Rv E(B-V),  Rv = 3.1
+# Distance
+| Parallax  d = 1/p
+| Cepheid   Mv=-2.43(logP-1)-4.05
+| RR Lyrae  Mv = +0.6
+| Type Ia   M = -19.3
+| Tully-F   dM = -10 log(v1/v2)
+| Hubble    v = H0 d;  t = 978/H0
+| Redshift  z = dL/L = v/c
+# Orbits
+| Kepler    P^2 = a^3 / M
+| Binary    M1/M2 = v2/v1
+| Circular  v = sqrt(GM/r)
+| Escape    v = sqrt(2GM/r)
+| Mass      M = v^2 r / G
+| Proper    vt = 4.74 pm d
+# Stars
+| L ~ M^3.5
+| t = E10 yr x M^-2.5
+# Compact
+| Eddington L = 1.26E38 M erg/s
+| Rs = 2GM/c^2 = 2.95 km x M
+| Chirp (m1 m2)^.6/(m1+m2)^.2
+| f(GW) = 2 f(orb)
+| Tidal rt = R (Mbh/M)^(1/3)
+
+@doc ref|Constants
+# Physical
+| G      6.674E-11 N m2/kg2
+| c      2.998E8 m/s
+| sigma  5.670E-8 W/m2/K4
+| h      6.626E-34 J s
+| k      1.381E-23 J/K
+| m(p)   1.673E-27 kg
+| Wien b 2.898E-3 m K
+| hc     1240 eV nm
+# Sun
+| Msun   1.989E30 kg
+| Lsun   3.828E26 W
+| Rsun   6.957E8 m
+| Tsun   5772 K
+| Mv     4.83     Mbol 4.74
+| B-V    0.65
+# Units
+| 1 AU   1.496E11 m
+| 1 ly   9.461E15 m = 63,241 AU
+| 1 pc   3.086E16 m = 3.26 ly
+| 1 pc   206,265 AU
+| 1 Mpc  3.086E22 m = 3.26 Mly
+| 1 yr   3.156E7 s
+| 1 erg/s = 1E-7 W
+| 1 arcsec = 1/206,265 rad
+# Cosmology
+| H0     67 (Planck) - 73 (SH0ES)
+| Age    13.8 Gyr
+| M(Ch)  1.4 Msun
+
+@doc ref|Rules & Test Tips
+# 2027 event
+* Theme: stellar evolution in normal and starburst galaxies.
+* Teams of 2, about 50 minutes.
+* Resources: computer/tablet + binder, OR two computers, OR two binders.
+* Two Class IV calculators per team.
+* Everything must work OFFLINE. No AI tools during the event.
+# Test day
+* Skim the whole test first.
+* Split it: one on math, one on objects and images.
+* Image ID questions are fast points.
+* ALWAYS write units.
+* Watch parentheses on logs and exponents.
+* If the test gives a value or a P-L relation, use theirs.
+* Tie-breakers are preselected questions: accuracy matters.
+# Image ID by wavelength
+* X-ray (Chandra): hot gas, ULXs, binaries. Often pink/purple dots.
+* IR (Spitzer, JWST): dust, hidden star formation.
+* UV (GALEX): young hot stars.
+* Radio (VLA): HI tails, jets.
+* Optical (Hubble): stars, pink HII regions, dark dust lanes.
+
+@quiz
+Q: What spectral class has the strongest hydrogen lines, and why not O stars?
+A: A (about 10,000 K). In O stars hydrogen is mostly ionized. In cooler stars few electrons sit in n=2.
+Q: Which supernova type has no hydrogen but strong silicon?
+A: Type Ia.
+Q: What powers Type Ia light curves?
+A: Radioactive decay: Ni-56 to Co-56 to Fe-56.
+Q: Which population are RR Lyrae stars?
+A: Population II: old and metal-poor.
+Q: Name the first ULX pulsar.
+A: M82 X-2 (NuSTAR, 2014).
+Q: What is a leading IMBH candidate on the list?
+A: M82 X-1, about 400 Msun.
+Q: What made finding GW170817's host galaxy possible?
+A: A small 3-detector sky area, plus the optical kilonova found 11 hours later in NGC 4993.
+Q: Why does IR show more star formation in the Antennae than optical?
+A: Dust hides young stars in optical. The dust re-emits that starlight in the infrared.
+Q: What type of galaxy is NGC 1569?
+A: A dwarf irregular starburst galaxy in the IC 342 group.
+Q: Why is MCG+07-33-027 unusual?
+A: It is an isolated field starburst with no obvious interaction trigger.
+Q: What makes a collisional ring galaxy?
+A: A companion passing nearly head-on through a disk's center launches an expanding ring density wave.
+Q: Which listed galaxy anchors Type Ia calibration through SN 1981B?
+A: NGC 4536.
+Q: Who proved M31 is a separate galaxy, and how?
+A: Edwin Hubble, with Cepheid variable V1 (1923-25).
+Q: What shows Terzan 5 is not a normal globular cluster?
+A: Two populations with different [Fe/H] and ages. Self-enrichment needs a once much more massive system.
+Q: Why do globular clusters have so many millisecond pulsars?
+A: High stellar encounter rates make neutron star binaries. Accretion spins the neutron stars up (recycling).
+Q: What does the Tully-Fisher relation link?
+A: A spiral galaxy's luminosity and its rotation speed: L ~ v^4.
+Q: Why is the Sombrero's dust lane so visible?
+A: We see it nearly edge-on, about 6 degrees from edge-on.
+Q: What drives M82's superwind?
+A: The combined supernovae and stellar winds of its nuclear starburst.
+Q: How does GW frequency compare to orbital frequency?
+A: f(GW) = 2 x f(orbit).
+Q: What is the Chandrasekhar limit?
+A: About 1.4 Msun: the most mass electron degeneracy can hold up in a white dwarf.
+Q: Blue vs red kilonova component?
+A: Blue: lanthanide-poor, fast, early. Red: lanthanide-rich and opaque, slower, infrared, later.
+Q: Where does the instability strip cross the horizontal branch?
+A: At the RR Lyrae region, about 7,000 K.
+Q: What does a lower main-sequence turnoff mean?
+A: An older cluster.
+Q: Name two ways to get distance without the ladder.
+A: Trigonometric parallax (nearby) and gravitational-wave standard sirens.
+Q: Why does the number of HMXBs trace star formation?
+A: HMXBs need massive, short-lived donor stars, so they exist only where stars formed recently.
+Q: Why is M31 blueshifted when the universe is expanding?
+A: Inside the Local Group gravity beats expansion. M31 is falling toward us at about 110 km/s.
+Q: Why was GRB 170817A so faint?
+A: We saw its jet 20-30 degrees off-axis.
+Q: What does ignoring dust do to a distance estimate?
+A: It makes the object look fainter, so you OVERestimate the distance.
+Q: Why is Arp 143 a triangle and not a ring?
+A: NGC 2444 is still close and pulling on NGC 2445, distorting the ring.
+Q: What did the 2008 TRGB distance change about NGC 1569?
+A: It moved from 7 to 11 Mly, making it brighter: a true starburst in the IC 342 group.

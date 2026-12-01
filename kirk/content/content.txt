@@ -1,0 +1,301 @@
+@doc Derivative Rules
+# Basic rules
+| Constant      d/dx(c) = 0
+| Power         d/dx(x^n) = n·x^(n-1)
+| Constant mult (c·f)' = c·f'
+| Sum           (f + g)' = f' + g'
+# Product and quotient
+| Product   (f·g)' = f'·g + f·g'
+| Quotient  (f/g)' = (f'·g - f·g')/g²
+> "Low d-high minus high d-low, over the square of what's below."
+# Chain rule
+| d/dx f(g(x)) = f'(g(x))·g'(x)
+* Derivative of the outside (inside left alone) times the derivative of the inside.
+| d/dx (3x + 1)^5 = 5(3x + 1)^4·3
+| d/dx sin(x²) = cos(x²)·2x
+# Definition
+| f'(x) = lim  (f(x+h) - f(x))/h
+|        h→0
+| f'(a) = lim  (f(x) - f(a))/(x - a)
+|        x→a
+* If a limit looks like one of these, it is a derivative in disguise.
+# Not differentiable
+* Corners and cusps (|x| at 0), vertical tangents (x^(1/3) at 0), and discontinuities.
+* Differentiable means continuous. Continuous does not always mean differentiable.
+
+@doc Trig, Exp, Log Derivatives
+# Trig (radians)
+| (sin x)' = cos x
+| (cos x)' = -sin x
+| (tan x)' = sec² x
+| (cot x)' = -csc² x
+| (sec x)' = sec x·tan x
+| (csc x)' = -csc x·cot x
+> The "co" functions get a minus sign.
+# Inverse trig
+| (arcsin x)' = 1/√(1 - x²)
+| (arccos x)' = -1/√(1 - x²)
+| (arctan x)' = 1/(1 + x²)
+# Exponential and log
+| (e^x)' = e^x
+| (a^x)' = a^x·ln a
+| (ln x)' = 1/x
+| (log_a x)' = 1/(x·ln a)
+| (ln|x|)' = 1/x
+# With the chain rule
+| (e^u)' = e^u·u'
+| (ln u)' = u'/u
+| (sin u)' = cos u·u'
+# Inverse functions
+| (f^-1)'(b) = 1/f'(a)  where f(a) = b
+* Find a first (the x that gives b), then flip the slope.
+
+@doc Implicit + Related Rates
+# Implicit differentiation
+* 1. Differentiate both sides with respect to x.
+* 2. Every time you differentiate y, multiply by dy/dx (chain rule).
+* 3. Collect dy/dx terms, factor, solve.
+| x² + y² = 25
+| 2x + 2y·dy/dx = 0
+| dy/dx = -x/y
+* Horizontal tangent: dy/dx = 0 (top = 0). Vertical tangent: bottom = 0.
+# Related rates steps
+* 1. Draw it. Name what changes.
+* 2. Write an equation linking the quantities.
+* 3. Differentiate with respect to t (every variable gets d/dt).
+* 4. Plug in numbers AFTER differentiating.
+* 5. Answer with units.
+# Formulas
+| Circle   A = πr²,  C = 2πr
+| Sphere   V = (4/3)πr³, S = 4πr²
+| Cone     V = (1/3)πr²h
+| Cylinder V = πr²h
+| Right tri  a² + b² = c²
+* Similar triangles fix a cone's r/h ratio, so you can remove one variable.
+
+@doc Limits
+# Basics
+* lim f(x) as x→a is the value f(x) approaches, not necessarily f(a).
+* Two-sided limit exists only if the left and right limits are equal.
+# Finding limits
+* 1. Plug in. A number means done.
+* 2. 0/0: factor and cancel, rationalize, or use L'Hopital.
+* 3. Nonzero/0: vertical asymptote. Check signs on each side for ±∞.
+# Special limits
+| lim sin(x)/x = 1        x→0
+| lim (1 - cos x)/x = 0   x→0
+| lim (1 + 1/x)^x = e      x→∞
+# At infinity (rational functions)
+| top degree < bottom   0
+| degrees equal         ratio of leads
+| top degree > bottom   ±∞
+* e^x beats any power of x; any power beats ln x.
+# L'Hopital's rule
+* Only for 0/0 or ∞/∞:
+| lim f/g = lim f'/g'
+* Take derivatives of top and bottom separately (NOT the quotient rule). Repeat if still indeterminate.
+# Squeeze theorem
+* If g ≤ f ≤ h and g, h have the same limit L, then f has limit L too.
+
+@doc Continuity + Theorems
+# Continuous at x = a
+* 1. f(a) is defined.
+* 2. lim f(x) as x→a exists.
+* 3. They are equal.
+# Discontinuities
+| Removable  hole: limit exists
+| Jump       left ≠ right
+| Infinite   vertical asymptote
+# Intermediate Value Theorem
+* f continuous on [a, b] and k between f(a) and f(b): then f(c) = k for some c in [a, b].
+# Extreme Value Theorem
+* f continuous on [a, b]: f has an absolute max AND an absolute min there.
+# Mean Value Theorem
+* f continuous on [a, b] and differentiable on (a, b): some c in (a, b) has
+| f'(c) = (f(b) - f(a))/(b - a)
+* Tangent slope = secant slope.
+* Rolle's: if f(a) = f(b), some f'(c) = 0.
+> On the AP exam, name the theorem AND check its conditions out loud.
+
+@doc Curve Analysis
+# First derivative
+| f' > 0   f increasing
+| f' < 0   f decreasing
+* Critical point: f'(c) = 0 or f'(c) undefined (with f(c) defined).
+* First derivative test: f' changes + to - → rel max; - to + → rel min.
+# Second derivative
+| f'' > 0   concave up (f' increasing)
+| f'' < 0   concave down
+* Inflection point: f'' changes sign (and f is defined there).
+* Second derivative test at f'(c) = 0: f''(c) > 0 rel min, f''(c) < 0 rel max, = 0 no info.
+# Candidates test (absolute extrema)
+* On [a, b]: check f at the endpoints and at every critical point. Biggest is the abs max, smallest the abs min.
+# Reading graphs of f'
+* f' above axis: f rises. f' crosses down through 0: f has a max. f' has a max or min: f has an inflection point.
+# Optimization
+* 1. Write what to maximize or minimize.
+* 2. Use the constraint to get one variable.
+* 3. Find critical points, test them and the endpoints.
+* 4. Answer the question asked, with units.
+
+@doc Motion
+# Position, velocity, acceleration
+| v(t) = s'(t)
+| a(t) = v'(t) = s''(t)
+| speed = |v(t)|
+# Reading the signs
+* v > 0: moving right (or up). v < 0: moving left.
+* v = 0 and changes sign: turns around.
+* Speeding up when v and a have the SAME sign. Slowing down when signs differ.
+# From velocity (integrals)
+| displacement = ∫ v(t) dt
+| total distance = ∫ |v(t)| dt
+| s(b) = s(a) + ∫ from a to b of v
+| average velocity = Δs / Δt
+* Total distance: split at the turnarounds, or integrate |v| on the calculator.
+
+@doc Linear Approx + Newton
+# Linearization (tangent line)
+| L(x) = f(a) + f'(a)(x - a)
+* Use it to estimate f near a.
+* Concave up: tangent lies below, so L UNDERestimates. Concave down: OVERestimates.
+# Differentials
+| dy = f'(x)·dx
+# Newton's method
+| x(n+1) = x(n) - f(x(n))/f'(x(n))
+* Start near the root. Fails if f'(x) = 0.
+# Local linearity
+* Zoom in on a differentiable function and it looks like its tangent line.
+
+@doc Integral Rules
+# Basic antiderivatives (+ C)
+| ∫ x^n dx = x^(n+1)/(n+1), n≠-1
+| ∫ 1/x dx = ln|x|
+| ∫ e^x dx = e^x
+| ∫ a^x dx = a^x/ln a
+| ∫ sin x dx = -cos x
+| ∫ cos x dx = sin x
+| ∫ sec² x dx = tan x
+| ∫ csc² x dx = -cot x
+| ∫ sec x·tan x dx = sec x
+| ∫ csc x·cot x dx = -csc x
+| ∫ 1/(1 + x²) dx = arctan x
+| ∫ 1/√(1 - x²) dx = arcsin x
+| ∫ tan x dx = -ln|cos x|
+# Linear inside
+| ∫ f(ax + b) dx = F(ax + b)/a
+| ∫ e^(3x) dx = e^(3x)/3
+# u-substitution
+* Pick u = the inside. du = u' dx. Everything must turn into u.
+| ∫ 2x·cos(x²) dx, u = x²
+|   = ∫ cos u du = sin(x²) + C
+* Definite: change the limits to u values (or switch back to x).
+# Integration by parts (BC)
+| ∫ u dv = uv - ∫ v du
+* LIATE: pick u as Log, Inverse trig, Algebraic, Trig, Exponential, in that order.
+
+@doc FTC + Accumulation
+# Fundamental Theorem, part 2
+| ∫ from a to b of f = F(b) - F(a)
+# Part 1
+| d/dx ∫ from a to x of f(t) dt = f(x)
+| d/dx ∫ from a to g(x) = f(g(x))·g'(x)
+| ∫ from h(x) to g(x):
+|   f(g)·g' - f(h)·h'
+# Properties
+| ∫ a to a = 0
+| ∫ b to a = -∫ a to b
+| ∫ a to b + ∫ b to c = ∫ a to c
+# Accumulation
+* F(x) = ∫ from a to x of f(t) dt: F increases where f > 0, has max/min where f changes sign, inflection where f has max/min.
+| amount at b = amount at a + ∫ rate
+> Rate in, rate out problems: net rate = in - out. Total = start + ∫ net.
+
+@doc Riemann Sums
+# Approximating area
+| Left    uses left endpoints
+| Right   uses right endpoints
+| Midpoint  uses the middle
+| Trapezoid (left + right)/2
+* Width Δx = (b - a)/n when equal.
+# Over or under?
+| f increasing  left under, right over
+| f decreasing  left over, right under
+| concave up    trap over, mid under
+| concave down  trap under, mid over
+# From a table
+* Widths can differ: multiply each height by its own width.
+| Trapezoid: Σ (Δx)(y₁ + y₂)/2
+# Limit definition
+| ∫ = lim Σ f(x_i)Δx as n→∞
+* Spot it: Δx = (b - a)/n and x_i = a + iΔx.
+
+@doc Area, Volume, Average
+# Area between curves
+| A = ∫ (top - bottom) dx
+| A = ∫ (right - left) dy
+* Find the crossing points for the limits. Split where the curves switch.
+# Disk and washer
+| Disk    V = π ∫ R² dx
+| Washer  V = π ∫ (R² - r²) dx
+* Around y = k: R = |f(x) - k|, r = |g(x) - k|.
+* Around a vertical line: use dy and functions of y.
+# Cross sections (side s)
+| Square            A = s²
+| Semicircle (diam) A = πs²/8
+| Equilateral tri   A = (√3/4)s²
+| Isosceles rt tri  A = s²/2 (leg s)
+| V = ∫ A(x) dx
+# Average value
+| f(avg) = (1/(b - a)) ∫ f dx
+* MVT for integrals: f(c) = average for some c in [a, b].
+# Arc length (BC)
+| L = ∫ √(1 + (f'(x))²) dx
+
+@doc Differential Equations
+# Separation of variables
+* 1. Get all y on one side with dy, all x with dx.
+* 2. Integrate both sides. Add + C to one side.
+* 3. Use the initial condition to find C.
+* 4. Solve for y.
+| dy/dx = xy  →  ∫ dy/y = ∫ x dx
+| ln|y| = x²/2 + C,  y = Ce^(x²/2)
+# Exponential growth and decay
+| dy/dt = ky  →  y = y₀·e^(kt)
+| k > 0 growth, k < 0 decay
+| doubling time = ln 2 / k
+# Slope fields
+* At each point (x, y), draw a short segment with slope dy/dx. Solutions follow the segments.
+* Slopes the same along a horizontal line: dy/dx depends only on y. Along a vertical line: only on x.
+# Euler's method
+| y(new) = y + Δx·(dy/dx at old point)
+* Concave up solution: Euler underestimates.
+# Logistic (BC)
+| dy/dt = ky(1 - y/L)
+* Grows fastest at y = L/2. Limit as t→∞ is L.
+
+@doc How to Type
+# Keys
+| arrows   move between boxes
+| enter    next box (or work it out)
+| del      erase (a whole sin( at once)
+| clear    empty the box, then back
+| mode     quit the app
+| [graph]  see all lines of a result
+# Functions
+| [sin] [cos] [tan]   radians
+| [2nd][sin]  arcsin(  (cos, tan too)
+| [ln] ln(     [2nd][ln]  e^(
+| [log] log(   [2nd][log] 10^(
+| [math] or [2nd][x²]   √(
+| [2nd][^]  π     [2nd][/]  e
+| [x²] ^2     [x^-1] ^(-1)
+# Variables
+| [X,T,θ,n]   x (or t in t boxes)
+| [alpha][1]  y (in boxes that use y)
+* 2nd and alpha are pressed and let go, then the next key.
+# Typing tips
+* 2x and 3sin(x) multiply without a times sign.
+* Number boxes take math: π/4, √(2), e^2.
+* Boxes marked optional can stay empty.
+* Answers show decimals, plus an exact form (3/4, π/2, 2√3) when there is one.

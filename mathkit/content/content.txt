@@ -1,0 +1,201 @@
+@doc How to Type
+# Keys
+| arrows   move between boxes
+| enter    next box (or solve)
+| del      erase one character
+| clear    empty the box, then back
+| mode     quit the app
+# Typing math
+| [X,T,θ,n]  types x
+| [,]        separates a list
+| [(-)]      negative sign
+| [x²]       squared
+| [^]        any power
+| [math]     square root √(
+* Number boxes take math too: type 3/4 or √(2) or 2^10 and it works it out.
+* 2x and 3(x+1) multiply without a times sign.
+# Polynomials as lists
+* Type only the coefficients, highest power first, with commas.
+| x² - 5x + 6      is  1,-5,6
+| 2x³ + x - 4      is  2,0,1,-4
+| x² - 9           is  1,0,-9
+> A missing power needs a 0 in its place.
+# Empty boxes
+* Some tools say "leave the unknown empty". Fill in what you know and skip the one you want.
+
+@doc Algebra
+# Quadratics
+| Standard   ax² + bx + c = 0
+| Formula    x = (-b ± √(b²-4ac))/2a
+| Discrim.   D = b² - 4ac
+* D > 0: two real answers. D = 0: one. D < 0: two complex answers.
+| Vertex     x = -b/2a
+| Vertex form  a(x - h)² + k
+| Sum of roots  -b/a,  product c/a
+# Factoring patterns
+| a² - b² = (a - b)(a + b)
+| a² + 2ab + b² = (a + b)²
+| a² - 2ab + b² = (a - b)²
+| a³ + b³ = (a + b)(a² - ab + b²)
+| a³ - b³ = (a - b)(a² + ab + b²)
+# Lines
+| Slope        m = (y2 - y1)/(x2 - x1)
+| Slope-int.   y = mx + b
+| Point-slope  y - y1 = m(x - x1)
+| Standard     Ax + By = C
+* Parallel: same slope. Perpendicular: slopes multiply to -1.
+| Distance  √((x2-x1)² + (y2-y1)²)
+| Midpoint  ((x1+x2)/2, (y1+y2)/2)
+# Systems
+* One answer: lines cross. None: parallel. Infinite: same line.
+
+@doc Exponents & Radicals
+# Exponent rules
+| a^m · a^n = a^(m+n)
+| a^m / a^n = a^(m-n)
+| (a^m)^n = a^(mn)
+| (ab)^n = a^n · b^n
+| a^0 = 1        a^(-n) = 1/a^n
+| a^(1/n) = n-th root of a
+| a^(m/n) = (n-th root of a)^m
+# Radical rules
+| √(ab) = √a · √b
+| √(a/b) = √a / √b
+| √(a²) = |a|
+* Simplify: pull out perfect squares. √72 = √(36·2) = 6√2.
+* Rationalize: 1/√2 = √2/2.
+# Logs
+| log_b(x) = y  means  b^y = x
+| log(xy) = log x + log y
+| log(x/y) = log x - log y
+| log(x^n) = n log x
+| Change of base  log_b x = ln x/ln b
+# Growth and interest
+| Compound    A = P(1 + r/n)^(nt)
+| Continuous  A = Pe^(rt)
+| Simple      I = Prt
+| Growth      y = a(1 + r)^t
+| Decay       y = a(1 - r)^t
+
+@doc Sequences & Series
+# Arithmetic (add d each time)
+| Term   a(n) = a1 + (n - 1)d
+| Sum    S(n) = n(a1 + a(n))/2
+| Sum    S(n) = n(2a1 + (n-1)d)/2
+| d = a(n) - a(n-1)
+# Geometric (multiply by r)
+| Term   a(n) = a1 · r^(n-1)
+| Sum    S(n) = a1(1 - r^n)/(1 - r)
+| Infinite  S = a1/(1 - r), |r| < 1
+| r = a(n)/a(n-1)
+* If |r| ≥ 1 the infinite sum does not exist (it diverges).
+# Recursive form
+| Arithmetic  a(n) = a(n-1) + d
+| Geometric   a(n) = r · a(n-1)
+# Handy sums
+| 1 + 2 + ... + n = n(n+1)/2
+| 1² + ... + n² = n(n+1)(2n+1)/6
+| 1³ + ... + n³ = (n(n+1)/2)²
+# Telling them apart
+* Same differences: arithmetic.
+* Same ratios: geometric.
+* Same SECOND differences: quadratic.
+
+@doc Unit Circle & Trig
+# Degrees and radians
+| 180° = π radians
+| deg to rad: multiply by π/180
+| rad to deg: multiply by 180/π
+# First quadrant (cos, sin)
+| 0°    0      (1, 0)
+| 30°   π/6    (√3/2, 1/2)
+| 45°   π/4    (√2/2, √2/2)
+| 60°   π/3    (1/2, √3/2)
+| 90°   π/2    (0, 1)
+* Other quadrants: same numbers, change the signs.
+> All Students Take Calculus: I all positive, II sin, III tan, IV cos.
+# Definitions
+| sin = opp/hyp    csc = 1/sin
+| cos = adj/hyp    sec = 1/cos
+| tan = opp/adj    cot = 1/tan
+| tan = sin/cos
+# Identities
+| sin² + cos² = 1
+| 1 + tan² = sec²
+| 1 + cot² = csc²
+| sin(-x) = -sin x,  cos(-x) = cos x
+# Triangles
+| Law of sines  a/sin A = b/sin B
+| Law of cosines
+|   c² = a² + b² - 2ab cos C
+| Area = (1/2) ab sin C
+# Special right triangles
+| 45-45-90   x, x, x√2
+| 30-60-90   x, x√3, 2x
+# Circles
+| Arc length   s = rθ   (radians)
+| Sector area  A = r²θ/2
+
+@doc Geometry
+# Area
+| Rectangle   lw
+| Triangle    bh/2
+| Trapezoid   (b1 + b2)h/2
+| Circle      πr²
+| Heron  √(s(s-a)(s-b)(s-c))
+|   where s = (a + b + c)/2
+# Circle
+| Circumference  2πr
+| Equation  (x-h)² + (y-k)² = r²
+# Volume
+| Box        lwh
+| Cylinder   πr²h
+| Cone       πr²h/3
+| Sphere     4πr³/3
+| Pyramid    Bh/3
+# Surface area
+| Sphere     4πr²
+| Cylinder   2πr² + 2πrh
+# Right triangles
+| a² + b² = c²
+* Common triples: 3-4-5, 5-12-13, 8-15-17, 7-24-25.
+# Polygons
+| Angle sum  (n - 2) · 180°
+| Each angle (regular)  that / n
+
+@doc Statistics
+# Center
+* Mean: add them up, divide by how many.
+* Median: the middle value once sorted. With an even count, average the middle two.
+* Mode: the most common value.
+# Spread
+| Range  max - min
+| IQR    Q3 - Q1
+* MAD: the average distance from the mean.
+* Standard deviation: square the distances from the mean, average them, then take the square root.
+| Sample SD divides by n - 1
+| Population SD divides by n
+# Outliers
+| below Q1 - 1.5 · IQR
+| above Q3 + 1.5 · IQR
+# Best-fit line
+* r near 1 or -1: strong line. r near 0: no linear pattern.
+
+@doc Rational Expressions
+# Simplifying
+* Factor the top and the bottom, then cancel factors that match.
+* Values that make the ORIGINAL bottom 0 stay excluded.
+# Graph features
+* Hole: a factor cancelled from top and bottom.
+* Vertical asymptote: a zero of the bottom that did not cancel.
+# Horizontal asymptote
+| top degree < bottom   y = 0
+| degrees equal   y = lead/lead
+| top one higher  slant: divide
+# Operations
+| a/b + c/d = (ad + bc)/(bd)
+| a/b · c/d = ac/(bd)
+| (a/b)/(c/d) = ad/(bc)
+# Word problems
+| Work   1/A + 1/B = 1/together
+| Motion d = rt

@@ -1,0 +1,423 @@
+@doc How to Type
+# Letters (for formulas)
+| [alpha] then a key   capital letter
+| [alpha][alpha] key   lowercase letter
+* The title bar shows A or a while a letter is waiting.
+|= NaCl = [a]N [a][a]a [a]C [a][a]l
+* Every element starts with a capital, so Co is cobalt and CO is carbon monoxide.
+# Formulas
+|= Ca(NO3)2    parentheses work
+|= CuSO4*5H2O  [x] makes the hydrate dot
+|= C3H8+O2>CO2+H2O   [sto→] is the arrow
+* Coefficients you type are ignored: the balancer finds its own.
+# Numbers
+|= 6.022E23    [2nd][,] types E
+| log( ln(    the [log] and [ln] keys
+|= 10^( e^(    [2nd][log] and [2nd][ln]
+| [x²] squared, [math] square root
+* Boxes that start with a number (like c = 4.18) are replaced as soon as you type.
+# Getting around
+| [graph]     see every result line
+| [clear]     empty a box, then go back
+| [mode]      quit from anywhere
+> Most tools work on any box: fill in what you know, leave the unknown blank.
+
+@doc Equation Sheet
+# Constants
+| NA = 6.022E23 /mol
+| R = 8.314 J/(mol K)
+|   = 0.08206 L atm/(mol K)
+| h = 6.626E-34 J s
+| c = 2.998E8 m/s
+| F = 96,485 C/mol e-
+| Kw = 1.0E-14 at 25°C
+| STP: 273.15 K, 1 atm, 22.4 L/mol
+| 1 atm = 760 mm Hg = 760 torr
+| K = °C + 273.15
+# Atoms and light
+| E = hν       c = λν
+# Gases and solutions
+| PV = nRT
+| P1V1/T1 = P2V2/T2
+| PA = Ptotal x XA
+| Ptotal = PA + PB + ...
+| n = m/M      D = m/V
+| KE = (1/2)mv²
+| M = mol solute / L solution
+| A = εbc
+# Kinetics
+| [A]t - [A]0 = -kt         (zero)
+| ln[A]t - ln[A]0 = -kt     (first)
+| 1/[A]t - 1/[A]0 = kt      (second)
+| t1/2 = 0.693/k             (first)
+# Equilibrium
+| Kc = [C]^c[D]^d / [A]^a[B]^b
+| Kw = [H3O+][OH-]
+| pH = -log[H3O+]  pOH = -log[OH-]
+| 14 = pH + pOH
+| Ka = [H3O+][A-]/[HA]
+| Kb = [OH-][HB+]/[B]
+| Kw = Ka x Kb   14 = pKa + pKb
+| pH = pKa + log([A-]/[HA])
+# Thermo and electrochem
+| q = mcΔT
+| ΔS° = ΣS°prod - ΣS°react
+| ΔH° = ΣΔHf°prod - ΣΔHf°react
+| ΔG° = ΣΔGf°prod - ΣΔGf°react
+| ΔG° = ΔH° - TΔS°
+| ΔG° = -RT ln K
+| ΔG° = -nFE°
+| I = q/t
+| E = E° - (RT/nF) ln Q
+
+@doc Unit 1: Atoms and Moles
+# 1.1 Moles and molar mass
+* A mole is 6.022E23 particles (Avogadro's number).
+* Molar mass (g/mol) = sum of the atomic masses in the formula.
+| grams / molar mass = moles
+| moles x 6.022E23 = particles
+| H2O: 2(1.008) + 16.00 = 18.02 g/mol
+# 1.2 Mass spectroscopy
+* Each peak is an isotope: its position is the mass, its height is the relative abundance.
+| average = Σ(mass x fraction)
+* The average lands closest to the most abundant isotope.
+# 1.3 Composition of pure substances
+* Law of definite proportions: a pure compound always has the same mass ratio of elements.
+| mass % = (count x atomic mass) / M
+# Empirical formula
+| 1. % → grams (assume 100 g)
+| 2. grams → moles
+| 3. divide by the smallest
+| 4. fix decimals: .5 times 2,
+|    .33 times 3
+* Molecular = empirical x (molar mass / empirical mass).
+# 1.4 Mixtures
+* A mixture's composition can vary. Use mass percent and the formula of each part to find how much of each is present.
+# 1.5 Electron configuration
+| 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p
+* Aufbau: fill lowest energy first. Hund: spread out in a subshell before pairing. Pauli: two per orbital, opposite spins.
+| Cr [Ar]4s1 3d5   Cu [Ar]4s1 3d10
+* Cations lose electrons from the highest n first: transition metals lose 4s before 3d.
+| Fe [Ar]4s2 3d6  Fe3+ [Ar]3d5
+* Coulomb's law: the attraction grows with more charge and smaller distance.
+# 1.6 Photoelectron spectroscopy (PES)
+* Each peak is a subshell. Position = binding energy (closer to the nucleus = higher energy, on the left). Height = number of electrons.
+| peak heights 2:2:6 → 1s2 2s2 2p6
+# 1.7 Periodic trends
+| Across a period (left to right)
+|   radius down, IE up, EN up
+| Down a group
+|   radius up, IE down, EN down
+* Across: more protons, same shell, so a stronger pull (higher effective nuclear charge).
+* Down: more shells, valence electrons farther away and more shielded.
+* Cations are smaller than their atom; anions are bigger.
+* A big jump in successive ionization energies shows when you start removing core electrons.
+# 1.8 Valence electrons and ions
+* Main-group atoms gain or lose electrons to match the nearest noble gas.
+| group 1: +1  group 2: +2  Al: +3
+| N3-  O2-  F-  (groups 15, 16, 17)
+
+@doc Unit 2: Bonding and Shapes
+# 2.1 Types of bonds
+| metal + nonmetal    ionic
+| nonmetal + nonmetal covalent
+| metal + metal       metallic
+* Bigger electronegativity difference = more polar. The more EN atom gets δ-.
+# 2.2 Potential energy and bond length
+* The bottom of the energy-vs-distance curve is the bond length; its depth is the bond energy.
+* Triple bonds are shortest and strongest; single bonds are longest and weakest.
+# 2.3 Ionic solids
+* Lattice energy grows with bigger charges and smaller ions (Coulomb's law).
+| MgO > NaF > NaCl > KBr
+* Ionic solids: high melting point, brittle, conduct only when melted or dissolved.
+# 2.4 Metals and alloys
+* Metals: a sea of mobile electrons, so they conduct, bend and shine.
+* Interstitial alloy: small atoms fill the gaps (steel = Fe + C), harder. Substitutional: similar-size atoms swap in (brass = Cu + Zn).
+# 2.5 Lewis diagrams
+| 1. count valence e- (± charge)
+| 2. single bonds to the central atom
+| 3. fill outer atoms to 8 (H gets 2)
+| 4. leftovers go on the central atom
+| 5. short? make double bonds
+* Exceptions: B and Be can have fewer than 8; atoms in period 3 and below can have more.
+# 2.6 Resonance and formal charge
+| FC = valence - lone e- - bonds
+* Best structure: formal charges closest to 0, and any negative charge on the most electronegative atom.
+* Resonance: the real structure is an average; the bonds are in between single and double.
+# 2.7 VSEPR and hybridization
+| domains  shape          angle  hyb
+| 2        linear          180   sp
+| 3        trig planar     120   sp2
+| 4        tetrahedral   109.5   sp3
+| 5        trig bipyr  90, 120  sp3d
+| 6        octahedral       90 sp3d2
+* A domain is a bond (single, double or triple counts once) or a lone pair.
+| 3 dom, 1 LP  bent (SO2)
+| 4 dom, 1 LP  trig pyramidal (NH3)
+| 4 dom, 2 LP  bent (H2O)
+| 5 dom, 1 LP  seesaw (SF4)
+| 5 dom, 2 LP  T-shaped (ClF3)
+| 5 dom, 3 LP  linear (XeF2)
+| 6 dom, 1 LP  square pyramidal
+| 6 dom, 2 LP  square planar (XeF4)
+* Lone pairs squeeze bond angles a little smaller.
+* Sigma bond: one in every bond. Pi bonds: the extra bond in a double (1) or triple (2).
+* Polar molecule: polar bonds that don't cancel. Symmetric shapes with identical outer atoms are nonpolar.
+
+@doc Unit 3: Gases and Solutions
+# 3.1 Intermolecular forces
+| London dispersion  all molecules
+| dipole-dipole      polar molecules
+| hydrogen bonding   H on N, O or F
+| ion-dipole         ions in water
+* More electrons = more polarizable = stronger London forces.
+* Stronger IMFs: higher boiling point, lower vapor pressure, higher viscosity and surface tension.
+# 3.2 Solids
+| ionic      ions        high mp
+| covalent   network     very high
+|  network   (diamond, SiO2)
+| molecular  IMFs only   low mp
+| metallic   e- sea      conducts
+# 3.3 Phases
+* Gases: far apart, fast. Liquids: close but moving past each other. Solids: fixed positions.
+# 3.4 Ideal gas law
+| PV = nRT   R = 0.08206 L atm/mol K
+| P1V1/T1 = P2V2/T2
+| M = DRT/P
+* Always use kelvin. Partial pressure = mole fraction x total pressure.
+# 3.5 Kinetic molecular theory
+* Average kinetic energy depends only on temperature. At the same T, lighter gases move faster.
+* Ideal gases: no volume, no attractions, elastic collisions.
+# 3.6 Real gases
+* Gases act least ideal at high pressure (molecule volume matters) and low temperature (attractions matter).
+* Real P is less than ideal because attractions soften collisions.
+# 3.7 Solutions
+| M = mol solute / L solution
+| M1V1 = M2V2
+* To make a solution: weigh the solid, dissolve, then fill a volumetric flask to the line.
+# 3.8 Particle drawings
+* Draw ions separated and surrounded by water: O (δ-) faces cations, H (δ+) faces anions.
+# 3.9 Separating mixtures
+* Chromatography: the part more attracted to the mobile phase travels farther. Distillation: separates by boiling point.
+# 3.10 Solubility
+* Like dissolves like: polar with polar, nonpolar with nonpolar.
+# 3.11 Spectroscopy
+| microwave  molecules rotate
+| infrared   bonds vibrate
+| UV-visible electrons jump levels
+# 3.12 Photons
+| E = hν     c = λν
+* Shorter wavelength = higher frequency = more energy per photon.
+* Photoelectric effect: only light above a threshold frequency knocks out electrons.
+# 3.13 Beer-Lambert law
+| A = εbc
+* Absorbance is proportional to concentration. Measure at the wavelength the sample absorbs most. Use a calibration line.
+
+@doc Unit 4: Reactions
+# 4.1 Physical vs chemical change
+* Chemical change: new substances (gas, color change, precipitate, heat). Physical: same substance (melting, dissolving).
+# 4.2 Net ionic equations
+| 1. write full equation with (aq)
+| 2. split strong electrolytes
+| 3. cancel spectator ions
+* Always soluble: group 1, NH4+, NO3-. Keep solids, liquids, gases and weak electrolytes together.
+| Ag+(aq) + Cl-(aq) → AgCl(s)
+# 4.3 Representations
+* Particle diagrams must show conservation of atoms.
+# 4.5 Stoichiometry
+| grams A → mol A → mol B → grams B
+|          /M     xratio   xM
+* Limiting reactant: divide each reactant's moles by its coefficient; the smallest runs out first.
+| % yield = actual / theoretical x 100
+# 4.6 Titration
+* At equivalence, moles of titrant match the moles of analyte (times the mole ratio). An indicator changes color near that point.
+# 4.7 Types of reactions
+| acid-base      H+ moves
+| redox          electrons move
+| precipitation  a solid forms
+| combustion     + O2 → CO2 + H2O
+# 4.8 Acid-base reactions
+* Bronsted-Lowry: acids donate H+, bases accept H+.
+| HA + B → A- + HB+
+# 4.9 Oxidation-reduction
+| LEO the lion says GER
+| Lose e- = Oxidized
+| Gain e- = Reduced
+* Oxidation number rules: elements 0; F -1; O -2; H +1 (-1 with metals); group 1 +1; group 2 +2; the sum equals the charge.
+* The oxidizing agent gets reduced; the reducing agent gets oxidized.
+* Balance redox: split into half-reactions, balance atoms, add H2O and H+, then electrons, then match electrons.
+
+@doc Unit 5: Kinetics
+# 5.1 Reaction rates
+* Faster with higher concentration, higher temperature, more surface area, or a catalyst.
+# 5.2 Rate law
+| rate = k[A]^m[B]^n
+* Orders come from experiments, not from the coefficients.
+| double [A], rate same  → order 0
+| double [A], rate doubles → order 1
+| double [A], rate 4 times → order 2
+| k units: M^(1-total order) s^-1
+# 5.3 Concentration over time
+| zero:   [A] vs t    straight
+| first:  ln[A] vs t  straight
+| second: 1/[A] vs t  straight
+* The straight graph tells you the order; slope = -k (first, zero) or +k (second).
+| t1/2 = 0.693/k   (first order)
+* First-order half-life doesn't depend on concentration (radioactive decay).
+# 5.4 Elementary reactions
+* For one step, the rate law comes from the coefficients: A + B → products has rate = k[A][B].
+# 5.5 Collision model
+* Molecules must collide hard enough (activation energy) and in the right orientation.
+# 5.6 Energy profiles
+* Ea = peak minus reactants. ΔH = products minus reactants. Higher T: more molecules above Ea.
+# 5.7 - 5.8 Mechanisms
+* The steps must add up to the overall equation. Intermediates are made then used up.
+* The slow step decides the rate law.
+# 5.9 Pre-equilibrium
+* A fast reversible first step: use its equilibrium to replace an intermediate in the slow step's rate law.
+# 5.10 Multistep profiles
+* One hump per step; the tallest hump is the slow step.
+# 5.11 Catalysts
+* A catalyst gives a new path with lower Ea. It is used, then made again, and is not in the overall equation.
+
+@doc Unit 6: Thermochemistry
+# 6.1 Endo and exo
+| exothermic   ΔH < 0  surroundings warm
+| endothermic  ΔH > 0  surroundings cool
+# 6.2 Energy diagrams
+* Exothermic: products lower than reactants. Endothermic: products higher.
+# 6.3 Heat transfer
+* Heat flows hot to cold until temperatures match. Heat lost = heat gained.
+# 6.4 Calorimetry
+| q = mcΔT   water c = 4.18 J/(g °C)
+| q rxn = -q solution
+| ΔH = q rxn / mol (in kJ/mol)
+* Temperature went up: exothermic, negative ΔH.
+# 6.5 Phase changes
+| q = n x ΔH fusion or vaporization
+* Temperature stays flat during a phase change. Melting and boiling are endothermic.
+# 6.6 Enthalpy of reaction
+* ΔH depends on the amounts: double the reaction, double ΔH. Reverse it, flip the sign.
+# 6.7 Bond enthalpies
+| ΔH = Σ broken - Σ formed
+* Breaking bonds takes energy; making bonds releases it.
+# 6.8 Enthalpy of formation
+| ΔH° = ΣnΔHf°(prod) - ΣnΔHf°(react)
+* ΔHf° of an element in its standard state is 0.
+# 6.9 Hess's law
+* Add steps to get the target reaction. Reverse a step: flip the sign of ΔH. Multiply a step: multiply ΔH.
+
+@doc Unit 7: Equilibrium
+# 7.1 - 7.2 Dynamic equilibrium
+* Forward and reverse rates are equal; concentrations stay constant (not equal).
+# 7.3 Q and K
+| K = [products]^coef / [reactants]
+* Leave out solids and pure liquids.
+| Q < K  shifts right
+| Q > K  shifts left
+| Q = K  at equilibrium
+# 7.4 - 7.5 Calculating K
+* K > 1: products favored. K < 1: reactants favored.
+# 7.6 Changing K
+| reverse reaction     1/K
+| multiply by n        K^n
+| add reactions        K1 x K2
+| Kp = Kc(RT)^Δn
+# 7.7 ICE tables
+| I  initial amounts
+| C  -ax, +cx (by coefficients)
+| E  initial + change
+* If K is tiny, x is small next to the start amount: drop it from (C - x) and check it's under 5%.
+# 7.8 Particle drawings
+* At equilibrium, count particles to get K or Q.
+# 7.9 - 7.10 Le Chatelier
+* The system shifts to undo a change.
+| add reactant      shift right
+| remove product    shift right
+| less volume       fewer gas moles side
+| heat (endo rxn)   right, K goes up
+| catalyst          no shift
+* Only temperature changes the value of K.
+# 7.11 Solubility (Ksp)
+| AgCl: Ksp = s²
+| Ag2CrO4: Ksp = (2s)²(s) = 4s³
+| CaF2: Ksp = 4s³
+| Ag3PO4: Ksp = 27s^4
+* Q > Ksp: a precipitate forms.
+# 7.12 Common-ion effect
+* Adding an ion the salt already makes lowers its solubility.
+
+@doc Unit 8: Acids and Bases
+# 8.1 Basics
+| pH = -log[H3O+]   [H3O+] = 10^-pH
+| pH + pOH = 14 at 25°C
+| Kw = [H3O+][OH-] = 1.0E-14
+* Kw grows with temperature, so neutral pH is below 7 when hot.
+# 8.2 Strong acids and bases
+| HCl HBr HI HNO3 HClO4 H2SO4
+| group 1 hydroxides, Ca Sr Ba (OH)2
+* Strong = 100% ionized: [H3O+] equals the acid concentration.
+# 8.3 Weak acids and bases
+| Ka = [H3O+][A-]/[HA]
+| x ≈ √(Ka x C)  if x < 5% of C
+| % ionized = x / C x 100
+* Diluting a weak acid raises the percent ionized.
+| Ka x Kb = Kw (conjugate pair)
+# 8.4 Acid-base reactions
+* Strong + strong: neutral at equivalence. Weak acid + strong base: basic at equivalence. Weak base + strong acid: acidic.
+# 8.5 Titration curves
+| start       weak acid alone
+| buffer      pH = pKa + log(A-/HA)
+| half-equiv  pH = pKa
+| equivalence only A- (basic)
+| after       extra OH- decides
+* Pick an indicator whose pKa is near the equivalence pH.
+# 8.6 Acid strength from structure
+* Stronger acid when the conjugate base is more stable: more electronegative atoms nearby, more oxygens, larger atom holding H (HI > HF).
+# 8.7 pH and pKa
+| pH < pKa   mostly HA
+| pH = pKa   half and half
+| pH > pKa   mostly A-
+# 8.8 - 8.9 Buffers
+* A weak acid plus its conjugate base resists pH change.
+| pH = pKa + log([A-]/[HA])
+* Added strong acid reacts with A-; added strong base reacts with HA. Do that reaction first, then use H-H.
+# 8.10 Buffer capacity
+* More moles of HA and A- = more capacity. Best when [A-] ≈ [HA], so pick an acid with pKa near the target pH.
+
+@doc Unit 9: Thermo and Electrochem
+# 9.1 - 9.2 Entropy
+* Entropy (S) is spread-out-ness. It goes up when solid → liquid → gas, when there are more gas moles, or when T rises.
+| ΔS° = ΣS°(prod) - ΣS°(react)
+# 9.3 Gibbs free energy
+| ΔG° = ΔH° - TΔS°
+* ΔS is usually in J: divide by 1000 to match kJ.
+| ΔH-  ΔS+  favored at all T
+| ΔH+  ΔS-  never favored
+| ΔH-  ΔS-  favored at low T
+| ΔH+  ΔS+  favored at high T
+| crossover T = ΔH / ΔS
+# 9.4 Thermodynamic vs kinetic control
+* Favored (ΔG < 0) doesn't mean fast: a high Ea can make a favored reaction too slow to see.
+# 9.5 Free energy and K
+| ΔG° = -RT ln K   (R = 8.314 J)
+| ΔG° < 0  →  K > 1
+# 9.6 Dissolving
+* Dissolving depends on breaking solute and solvent attractions and forming new ones, plus the entropy change.
+# 9.7 Coupled reactions
+* An unfavorable reaction can be driven by pairing it with a very favorable one (add the ΔG values).
+# 9.8 Galvanic and electrolytic cells
+| AN OX: anode = oxidation
+| RED CAT: cathode = reduction
+* Galvanic: favored, makes current, E° > 0. Electrolytic: needs a power source, E° < 0.
+* Electrons flow anode → cathode through the wire. In the salt bridge, anions move toward the anode.
+# 9.9 Cell potential
+| E°cell = E°cathode - E°anode
+| ΔG° = -nFE°
+* Never multiply E° by the coefficients.
+# 9.10 Nonstandard conditions
+| E = E° - (RT/nF) ln Q
+* Q < 1: E is higher than E°. When the cell runs down, Q = K and E = 0.
+# 9.11 Electrolysis
+| q = It    mol e- = q / 96485
+| grams = mol e- / (e- per ion) x M
